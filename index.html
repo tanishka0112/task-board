@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> Task Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Pastel Task Board</h1>
+  <div class="theme-switcher">
+    <button id="theme-btn">🌗 Switch Theme</button>
+  </div>
+  <div class="task-input-container">
+    <input id="new-task-input" type="text" placeholder="Enter new task..." />
+    <button id="add-task-btn">Add Task</button>
+  </div>
+  <div class="board">
+    <div class="column" data-status="todo">
+      <h3>To Do <span class="task-count" id="todo-count">0</span></h3>
+      <div class="task-list" id="todo-list"></div>
+    </div>
+    <div class="column" data-status="inprogress">
+      <h3>In Progress <span class="task-count" id="inprogress-count">0</span></h3>
+      <div class="task-list" id="inprogress-list"></div>
+    </div>
+    <div class="column" data-status="done">
+      <h3>Done <span class="task-count" id="done-count">0</span></h3>
+      <div class="task-list" id="done-list"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
